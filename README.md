@@ -1,2 +1,1 @@
-# ArquitecturaS_Proyecto
-Proyecto
+
